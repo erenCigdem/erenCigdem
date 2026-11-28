@@ -4,7 +4,7 @@
 ### Hi there, I'm Eren! 👋
 
 - 🔭 **I’m currently working on** basic Python console apps and exercises.
-- 🌱 **I’m currently learning** Python (Week 3 of my coding course!).
+- 🌱 **I’m currently learning** Python (Week 4 of my coding course!).
 - 🤔 **I’m looking for help with** beginner-friendly Python project ideas.
 - 📫 **How to reach me:** naziferen1@gmail.com
 - ⚡ **Fun fact:** I just built my very first formatted table in Python!
