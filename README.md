@@ -33,6 +33,6 @@
 | :--- | :--- | :---: |
 | **[🐍 Python-Proje-1](https://github.com/erenCigdem/Python-Proje-1)** | 10 modüllü, 35+ işlevli modüler Python konsol uygulaması | ✅ Tamamlandı |
 | **[🌐 Kişisel Portföy Sitesi](https://erencigdem.github.io)** | TR/EN dil destekli, GitHub Pages tabanlı kişisel web sitem | ✅ Yayında |
-| **📁 Proje-2: Dosya İşlemleri** | Verileri dosyada tutan CRUD uygulaması ve `.exe` derlemesi | ⏳ Yakında |
+| **[📁 Python-Proje-2](https://github.com/erenCigdem/Python-Proje-2)** | Verileri dosyada tutan CRUD uygulaması ve `.exe` derlemesi | ✅ Tamamlandı |
 | **🖥️ Proje-3: Masaüstü Uygulaması** | PyQt5 / Tkinter ile şifreli girişli ve veritabanlı GUI uygulaması | ⏳ Planlanıyor |
 | **🌍 Proje-4 & 5: Web ve Yapay Zeka** | Django/Flask canlı web uygulaması ve Yapay Zeka bitirme projesi | ⏳ Planlanıyor |
