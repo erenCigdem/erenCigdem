@@ -18,13 +18,8 @@
 
 <br />
 
-<a href="https://erencigdem.github.io">
-  <img src="https://img.shields.io/badge/Portf%C3%B6y-21262D?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portföy" />
-</a>
-<a href="mailto:naziferen1@gmail.com">
-  <img src="https://img.shields.io/badge/E--Posta-21262D?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="E-Posta" />
-</a>
-
+<a href="https://erencigdem.github.io"><img src="https://img.shields.io/badge/Portf%C3%B6y-21262D?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portföy" /></a>
+<a href="mailto:naziferen1@gmail.com"><img src="https://img.shields.io/badge/E--Posta-21262D?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="E-Posta" /></a>
 
 </div>
 
@@ -44,9 +39,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,vscode,git,github,html,css&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,vscode,git,github,html,css&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,vscode,git,github,html,css&theme=dark" alt="Python, VS Code, Git, GitHub, HTML ve CSS" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cvscode%2Cgit%2Cgithub%2Chtml%2Ccss&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cvscode%2Cgit%2Cgithub%2Chtml%2Ccss&theme=light" />
+  <img src="https://skillicons.dev/icons?i=py%2Cvscode%2Cgit%2Cgithub%2Chtml%2Ccss&theme=dark" alt="Python, VS Code, Git, GitHub, HTML ve CSS" />
 </picture>
 
 </div>
