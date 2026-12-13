@@ -24,9 +24,7 @@
 <a href="mailto:naziferen1@gmail.com">
   <img src="https://img.shields.io/badge/E--Posta-21262D?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="E-Posta" />
 </a>
-<a href="https://github.com/erenCigdem">
-  <img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-</a>
+
 
 </div>
 
